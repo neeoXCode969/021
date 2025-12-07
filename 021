@@ -7,7 +7,7 @@ local urlVip = "https://raw.githubusercontent.com/neeoXCode969/Vip-user/refs/hea
 local urlSatuan = "https://raw.githubusercontent.com/neeoXCode969/Vip-user/refs/heads/main/PREMIUMMM.txt"
 
 local successUrls = {
-    "loadstring(game:HttpGet("https://raw.githubusercontent.com/neeoXCode969/PREMM/refs/heads/main/premm"))()",
+    "https://raw.githubusercontent.com/neeoXCode969/021/refs/heads/main/021",
 }
 
 
